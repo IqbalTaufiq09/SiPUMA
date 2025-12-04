@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Registrasi SiPUMA</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body {
+      margin: 0;
+      background: #ffffff;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+
+    .top-bar {
+      background: #e0e0e0;
+      padding: 25px 40px;
+    }
+
+    .top-bar h1 {
+      margin: 0;
+      font-size: 32px;
+      font-weight: 700;
+    }
+
+    .container {
+      flex: 1;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .card {
+      width: 520px;
+    }
+
+    .card h2 {
+      text-align: center;
+      margin-bottom: 25px;
+      font-size: 26px;
+    }
+
+    .form-group {
+      display: flex;
+      align-items: center;
+      margin-bottom: 16px;
+    }
+
+    .form-group label {
+      width: 180px;
+      font-weight: 600;
+    }
+
+    .form-group input[type="text"],
+    .form-group input[type="password"] {
+      flex: 1;
+      padding: 10px 12px;
+      border-radius: 10px;
+      border: 1px solid #cccccc;
+      background: #f7f7f7;
+      font-size: 14px;
+    }
+
+    .terms {
+      margin: 18px 0;
+      font-size: 13px;
+    }
+
+    .terms input {
+      margin-right: 8px;
+    }
+
+    .terms b {
+      font-weight: 700;
+    }
+
+    .btn {
+      width: 100%;
+      padding: 12px 0;
+      border-radius: 10px;
+      border: none;
+      font-weight: 700;
+      font-size: 14px;
+      cursor: pointer;
+      background: #d3d3d3;
+      color: #000000;
+      margin-top: 5px;
+    }
+
+    .login-link {
+      margin-top: 10px;
+      text-align: center;
+      font-size: 13px;
+    }
+
+    .login-link b {
+      font-weight: 700;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header abu-abu atas -->
+  <div class="top-bar">
+    <h1>Registrasi</h1>
+  </div>
+
+  <!-- Konten utama -->
+  <div class="container">
+    <div class="card">
+      <h2>Registrasi</h2>
+
+      <div class="form-group">
+        <label for="username">Username:</label>
+        <input id="username" type="text" placeholder="Masukkan username">
+      </div>
+
+      <div class="form-group">
+        <label for="nama">Nama Lengkap:</label>
+        <input id="nama" type="text" placeholder="Masukkan nama lengkap">
+      </div>
+
+      <div class="form-group">
+        <label for="password">Password:</label>
+        <input id="password" type="password" placeholder="Masukkan password">
+      </div>
+
+      <div class="form-group">
+        <label for="konfirmasi">Konfirmasi Password:</label>
+        <input id="konfirmasi" type="password" placeholder="Ulangi password">
+      </div>
+
+      <div class="terms">
+        <label>
+          <input type="checkbox">
+          Saya menyetujui <b>Syarat &amp; Ketentuan Kebijakan Privasi</b>
+        </label>
+      </div>
+
+      <button class="btn">DAFTAR</button>
+
+      <div class="login-link">
+        Sudah punya akun? <b>LOG IN</b>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>

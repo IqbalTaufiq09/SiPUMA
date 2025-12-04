@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Dashboard Admin - SiPUMA</title>
+  <style>
+  .product-buttons {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+  }
+
+  .product-btn {
+    background: #ffffff;
+    border-radius: 18px;
+    padding: 12px 8px;
+    border: 1px solid #dddddd;
+    text-align: center;
+    cursor: pointer;
+    transition: 0.2s;
+  }
+
+  .product-btn img {
+    width: 45px;
+    height: 45px;
+    object-fit: contain;
+    margin-bottom: 6px;
+  }
+
+  .product-btn span {
+    display: block;
+    font-size: 12px;
+    font-weight: 600;
+  }
+
+  .product-btn:hover {
+    box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+    transform: translateY(-2px);
+  }
+</style>
+
+<div class="product-buttons">
+  <button class="product-btn">
+    <img src="img/makanan.png" alt="Makanan">
+    <span>Makanan & Minuman</span>
+  </button>
+
+  <button class="product-btn">
+    <img src="img/fashion.png" alt="Fashion">
+    <span>Fashion</span>
+  </button>
+
+  <button class="product-btn">
+    <img src="img/fotografi.png" alt="Fotografi">
+    <span>Fotografi</span>
+  </button>
+
+  <button class="product-btn">
+    <img src="img/elektronik.png" alt="Elektronik">
+    <span>Elektronik</span>
+  </button>
+
+  <button class="product-btn">
+    <img src="img/jasa-online.png" alt="Jasa Online">
+    <span>Jasa Online</span>
+  </button>
+
+  <button class="product-btn">
+    <img src="img/hadiah.png" alt="Hadiah">
+    <span>Hadiah & Dekorasi</span>
+  </button>
+</div>
+
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="top-bar">
+    <div class="top-left">
+      <div class="menu-icon">
+        <span></span><span></span><span></span>
+      </div>
+      <div class="title">Dashboard Admin</div>
+    </div>
+    <div class="top-right">
+      <span>🛒</span>
+      <span>👤</span>
+    </div>
+  </header>
+
+  <!-- KONTEN UTAMA -->
+  <main class="main">
+    <div class="content-wrapper">
+      <div class="dashboard-box">
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
+          <div class="sidebar-title">Dashboard</div>
+          <div class="menu-item">
+            <span>BERANDA</span><span class="arrow">&gt;</span>
+          </div>
+          <div class="menu-item">
+            <span>TAMBAH PRODUK &amp; JASA</span><span class="arrow">&gt;</span>
+          </div>
+          <div class="menu-item">
+            <span>Log Out</span><span class="arrow">&gt;</span>
+          </div>
+        </aside>
+
+        <!-- AREA ICON & TOMBOL -->
+        <section class="dashboard-main">
+          <div class="icon-grid">
+            <span>🧁</span>
+            <span>👕</span>
+            <span>📷</span>
+            <span>💻</span>
+            <span>🌐</span>
+            <span>💐</span>
+          </div>
+
+          <button class="button-main">Tentang Produk</button>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="bottom-bar">
+    <b>SiPUMA - Sistem Marketplace Mandiri ITMG</b><br>
+    Platform Marketplace internal untuk Mahasiswa Institut Teknologi Mitra Gama<br>
+    ©2025 ITMG - Kelompok 4 Capstone Project
+  </footer>
+
+</body>
+</html>

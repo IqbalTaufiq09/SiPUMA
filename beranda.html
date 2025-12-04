@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>SiPUMA - Marketplace Mahasiswa ITMG</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body {
+      margin: 0;
+      background: #ffffff;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+
+    /* HEADER ATAS */
+    .header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 15px 30px;
+      background: #ffffff;
+    }
+
+    .header-left {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+    }
+
+    .menu-icon {
+      width: 26px;
+      height: 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      cursor: pointer;
+    }
+
+    .menu-icon span {
+      display: block;
+      height: 3px;
+      background: #000000;
+      border-radius: 3px;
+    }
+
+    .logo-text {
+      font-size: 26px;
+      font-weight: 700;
+    }
+
+    .header-center {
+      text-align: center;
+      flex: 1;
+      font-size: 14px;
+    }
+
+    .header-center h2 {
+      margin: 0;
+      font-size: 18px;
+      font-weight: 700;
+    }
+
+    .header-center span {
+      color: #777777;
+    }
+
+    .header-right {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      font-size: 22px;
+      cursor: pointer;
+    }
+
+    /* SEARCH BAR */
+    .search-area {
+      display: flex;
+      justify-content: center;
+      margin: 10px 0 20px;
+    }
+
+    .search-box {
+      display: flex;
+      align-items: center;
+      background: #e6e6e6;
+      border-radius: 20px;
+      padding: 6px 10px;
+      width: 60%;
+      max-width: 600px;
+    }
+
+    .search-icon {
+      margin-right: 8px;
+      font-size: 14px;
+    }
+
+    .search-box input {
+      flex: 1;
+      border: none;
+      background: transparent;
+      outline: none;
+      font-size: 13px;
+    }
+
+    .search-button {
+      margin-left: 10px;
+      padding: 6px 20px;
+      border-radius: 20px;
+      border: none;
+      background: #d3d3d3;
+      cursor: pointer;
+      font-weight: 600;
+      font-size: 13px;
+    }
+
+    /* KONTEN UTAMA */
+    .main-wrapper {
+      flex: 1;
+      padding: 10px 30px 30px;
+    }
+
+    .card-wrapper {
+      background: #e6e6e6;
+      border-radius: 15px;
+      padding: 20px;
+    }
+
+    h3.section-title {
+      margin: 0 0 10px;
+      font-size: 15px;
+      font-weight: 700;
+    }
+
+    /* GRID PRODUK POPULER */
+    .popular-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 15px;
+      margin-bottom: 20px;
+    }
+
+    .product-card {
+      background: #ffffff;
+      border-radius: 15px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      min-height: 150px;
+    }
+
+    .product-top {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 36px;
+    }
+
+    .product-bottom {
+      border-top: 1px solid #dddddd;
+      padding: 10px 12px;
+      font-size: 12px;
+    }
+
+    .product-name {
+      font-weight: 700;
+      margin-bottom: 3px;
+    }
+
+    .product-price {
+      font-size: 12px;
+      margin-bottom: 8px;
+    }
+
+    .product-actions {
+      display: flex;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .product-actions button {
+      flex: 1;
+      padding: 6px 0;
+      font-size: 11px;
+      border-radius: 10px;
+      border: none;
+      background: #d3d3d3;
+      cursor: pointer;
+      font-weight: 600;
+    }
+
+    /* KATEGORI TERBARU */
+    .category-row {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 15px;
+      margin-top: 10px;
+    }
+
+    .category-card {
+      background: #ffffff;
+      border-radius: 15px;
+      height: 100px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      gap: 10px;
+      font-size: 13px;
+      font-weight: 600;
+    }
+
+    /* FOOTER BAWAH */
+    .bottom-bar {
+      background: #e0e0e0;
+      padding: 20px 30px;
+      text-align: center;
+      font-size: 12px;
+      line-height: 1.6;
+    }
+
+    .bottom-bar b {
+      font-weight: 700;
+    }
+
+    /* RESPONSIVE SEDERHANA */
+    @media (max-width: 768px) {
+      .popular-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .category-row {
+        grid-template-columns: 1fr;
+      }
+
+      .search-box {
+        width: 90%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="header">
+    <div class="header-left">
+      <div class="menu-icon">
+        <span></span><span></span><span></span>
+      </div>
+      <div class="logo-text">SiPUMA</div>
+    </div>
+
+    <div class="header-center">
+      <h2>Marketplace Mahasiswa ITMG</h2>
+      <span>Temukan produk dan jasa kreatif dari mahasiswa untuk mahasiswa</span>
+    </div>
+
+    <div class="header-right">
+      <span>🛒</span>
+      <span>👤</span>
+    </div>
+  </header>
+
+  <!-- SEARCH BAR -->
+  <div class="search-area">
+    <div class="search-box">
+      <span class="search-icon">🔍</span>
+      <input type="text" placeholder="Cari produk atau jasa...">
+      <button class="search-button">Cari</button>
+    </div>
+  </div>
+
+  <!-- KONTEN -->
+  <main class="main-wrapper">
+    <div class="card-wrapper">
+      <h3 class="section-title">Kategori Populer</h3>
+
+      <div class="popular-grid">
+        <!-- Kartu 1 -->
+        <div class="product-card">
+          <div class="product-top">🧁</div>
+          <div class="product-bottom">
+            <div class="product-name">Kue Brownis Homemade</div>
+            <div class="product-price">Rp 25.000</div>
+            <div class="product-actions">
+              <button>Keranjang</button>
+              <button>Detail</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Kartu 2 -->
+        <div class="product-card">
+          <div class="product-top">👕</div>
+          <div class="product-bottom">
+            <div class="product-name">Kaos Sablon Custom</div>
+            <div class="product-price">Rp 50.000</div>
+            <div class="product-actions">
+              <button>Keranjang</button>
+              <button>Detail</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Kartu 3 -->
+        <div class="product-card">
+          <div class="product-top">💻</div>
+          <div class="product-bottom">
+            <div class="product-name">Servis Laptop</div>
+            <div class="product-price">Rp 50.000</div>
+            <div class="product-actions">
+              <button>Keranjang</button>
+              <button>Detail</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <h3 class="section-title">Produk &amp; Jasa Terbaru</h3>
+
+      <div class="category-row">
+        <div class="category-card">
+          <div style="font-size:30px;">💻</div>
+          <div>Elektronik</div>
+        </div>
+        <div class="category-card">
+          <div style="font-size:30px;">👥</div>
+          <div>Jasa</div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="bottom-bar">
+    <b>SiPUMA - Sistem Marketplace Mandiri ITMG</b><br>
+    Platform Marketplace internal untuk Mahasiswa Institut Teknologi Mitra Gama<br>
+    ©2025 ITMG - Kelompok 4 Capstone Project
+  </footer>
+
+</body>
+</html>
